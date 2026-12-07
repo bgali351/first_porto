@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "node compile-tw.js && next dev --webpack",
+    "build": "node compile-tw.js && next build --webpack",
     "start": "next start",
     "lint": "eslint"
   },
