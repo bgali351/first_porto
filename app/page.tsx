@@ -275,7 +275,7 @@ export default function Home() {
             >
               <polygon points="12,2 14.5,9.5 22,12 14.5,14.5 12,22 9.5,14.5 2,12 9.5,9.5" />
             </svg>
-            <span className="font-sans font-bold text-xl md:text-2xl tracking-tight text-[#1A1A1A]">
+            <span className="font-sans font-bold text-xl pr-2 md:text-2xl tracking-tight text-[#1A1A1A]">
               Oktaveian
             </span>
           </a>
@@ -309,10 +309,10 @@ export default function Home() {
           </nav>
 
           {/* Desktop CTA Button */}
-          <div className="hidden sm:block">
+          <div className="hidden sm:block px-5" >
             <a
               href="mailto:oktabgali123@gmail.com"
-              className="inline-block border-2 border-[#1A1A1A] px-5 py-2.5 rounded-[10px] font-mono text-xs md:text-sm font-bold hover:bg-[#1A1A1A] hover:text-white transition-all duration-200 brutal-shadow-sm active:translate-y-0.5"
+              className="inline-block border-2 border-[#1A1A1A] px-3 py-2.5 rounded-[10px] font-mono text-xs md:text-sm font-bold hover:bg-[#1A1A1A] hover:text-white transition-all duration-200 brutal-shadow-sm active:translate-y-0.5"
             >
               Hubungi Saya
             </a>
