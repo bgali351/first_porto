@@ -450,7 +450,8 @@ export default function Home() {
                 
                 {/* Secondary Button: Unduh CV */}
                 <a
-                  href="#kontak"
+                  href="/CV-Oktaveian-Aliansyah.pdf"
+                  download="CV-Oktaveian-Aliansyah.pdf"
                   className="border-2 border-[#1A1A1A] bg-white text-[#1A1A1A] px-5 py-3.5 rounded-[10px] font-mono text-xs sm:text-sm font-bold hover:bg-[#F1F1F1] transition-all flex items-center gap-2 brutal-shadow-sm active:translate-y-0.5"
                 >
                   <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true">
